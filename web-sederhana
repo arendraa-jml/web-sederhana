@@ -7,6 +7,6 @@ use Illuminate\Database\Eloquent\Model;
 class Book extends Model
 {
     protected $fillable = [
-         'judul', 'jenis', 'tahun_terbit','penulis', 'penerbit','stok'
+         'judul', 'jeniz', 'tahun_terbit','penulis', 'penerbit','stok'
     ];
 }
